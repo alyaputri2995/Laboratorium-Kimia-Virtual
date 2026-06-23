@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Laboratorium Kimia Virtual
+</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h2>🧪 Virtual Lab Kimia</h2>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#materi">Materi</a></li>
+
+<li><a href="#simulasi">Simulasi</a></li>
+
+<li><a href="#alat">Alat</a></li>
+
+<li><a href="#kuis">Kuis</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<!-- HOME -->
+
+<section id="home" class="hero">
+
+<h1>
+Laboratorium Kimia Virtual
+</h1>
+
+
+<p>
+Media pembelajaran praktikum kimia berbasis web
+</p>
+
+
+<button onclick="scrollSimulasi()">
+Mulai Praktikum
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- MATERI -->
+
+<section id="materi">
+
+
+<h2>
+Materi Kimia
+</h2>
+
+
+<div class="card-container">
+
+
+<div class="card">
+
+<h3>Asam Basa</h3>
+
+<p>
+Mempelajari sifat larutan asam dan basa serta perubahan indikator.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Reaksi Kimia</h3>
+
+<p>
+Memahami proses perubahan zat menjadi zat baru.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Titrasi</h3>
+
+<p>
+Simulasi menentukan konsentrasi larutan menggunakan titrasi.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- SIMULASI -->
+
+
+<section id="simulasi">
+
+
+<h2>
+Simulasi Pencampuran Larutan
+</h2>
+
+
+<p>
+Pilih dua larutan untuk melihat hasil reaksi.
+</p>
+
+
+
+<select id="larutan1">
+
+<option value="asam">
+Larutan Asam (HCl)
+</option>
+
+<option value="basa">
+Larutan Basa (NaOH)
+</option>
+
+<option value="air">
+Air (H2O)
+</option>
+
+
+</select>
+
+
+
+<select id="larutan2">
+
+
+<option value="basa">
+Larutan Basa (NaOH)
+</option>
+
+
+<option value="asam">
+Larutan Asam (HCl)
+</option>
+
+
+<option value="garam">
+Larutan Garam (NaCl)
+</option>
+
+
+</select>
+
+
+
+<br><br>
+
+
+<button onclick="mulaiReaksi()">
+Campurkan
+</button>
+
+
+
+<div id="tabung">
+
+⚗️
+
+</div>
+
+
+
+<h3 id="hasilReaksi">
+
+Hasil reaksi muncul di sini
+
+</h3>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ALAT LAB -->
+
+<section id="alat">
+
+
+<h2>
+Alat Laboratorium
+</h2>
+
+
+
+<div class="card-container">
+
+
+<div class="card">
+
+<h3>🔬 Mikroskop</h3>
+
+<p>
+Mengamati objek berukuran kecil.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>⚗️ Erlenmeyer</h3>
+
+<p>
+Tempat mencampurkan larutan.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🧪 Tabung Reaksi</h3>
+
+<p>
+Wadah eksperimen kimia.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- KUIS -->
+
+
+<section id="kuis">
+
+
+<h2>
+Kuis Kimia
+</h2>
+
+
+
+<p>
+1. Rumus kimia air adalah?
+</p>
+
+
+
+<button onclick="jawaban(false)">
+CO2
+</button>
+
+
+<button onclick="jawaban(true)">
+H2O
+</button>
+
+
+<button onclick="jawaban(false)">
+NaCl
+</button>
+
+
+
+<p id="nilai">
+
+Nilai: 0
+
+</p>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+<p>
+© 2026 Laboratorium Kimia Virtual
+</p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
